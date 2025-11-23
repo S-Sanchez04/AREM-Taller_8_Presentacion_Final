@@ -1,32 +1,31 @@
-# 🙋‍♂️ Reflexión Individual
+# 🙋‍♂ Reflexión Individual
 
-## 👤 Nombre del Estudiante
-_Escriba su nombre completo aquí._
+## 👤 Nombre del Estudiante  
+Mateo Gonzalez Cano
 
-## 💼 Rol en el equipo
-_Describa el rol principal que desempeñó en el desarrollo del proyecto arquitectónico._
-(Ej: modelador BPMN, responsable del análisis STRIDE, encargado del modelado de datos, presentador del equipo, etc.)
+## 💼 Rol en el Equipo  
+Mi rol principal fue apoyar el análisis normativo (ISO 27001 – cumplimiento) y organizar el modelo TO-BE. También participé en la revisión del STRIDE y en la preparación de la presentación final.
 
 ## 🎓 Aprendizajes Clave
 
-- 📌 Aprendí a [ejemplo: estructurar procesos usando BPMN con base en un proceso real del cliente].
-- 💡 Comprendí mejor [ejemplo: cómo una arquitectura bien diseñada facilita la toma de decisiones técnicas].
-- ⚙️ Practiqué habilidades como [ejemplo: trabajo en equipo, modelado visual, documentación técnica].
+- 📌 Aprendí a diseñar procesos más claros y sostenibles, conectando el AS-IS, los riesgos y la propuesta TO-BE con las necesidades reales del cliente.
+- 💡 Comprendí mejor la importancia de tener una arquitectura organizada para reducir errores y mejorar la relación con el cliente, especialmente en procesos repetitivos como los informes mensuales.
+- ⚙ Practiqué habilidades como documentación técnica, análisis de cumplimiento, modelamiento de procesos y coordinación dentro del equipo, especialmente cuando hubo cambios internos.
 
 ## 🔄 Retos Superados
 
-- Tuve dificultades con [ejemplo: representar correctamente los flujos del sistema en C4], pero logré superarlo mediante [ejemplo: consultas al docente, revisión de ejemplos reales, uso de draw.io].
-- Aprendí que es importante [ejemplo: validar los supuestos del cliente antes de modelar].
+Tuve dificultades cuando Santafé dejó el equipo, ya que él era quien llevaba la comunicación con el cliente y tenía mucho contexto. Ese cambio nos generó un poco de desorden al inicio.  
+Logré superarlo apoyándome en una mejor documentación, revisando de nuevo la información del cliente y reorganizando el proceso junto con el equipo para que no dependiera de una sola persona.
 
 ## 🌱 Áreas por Mejorar
 
-- Me gustaría reforzar mi conocimiento en [ejemplo: modelado de infraestructura o evaluación de riesgos].
-- Reconozco que debo mejorar [ejemplo: mi gestión del tiempo para cumplir con entregas parciales].
+Me gustaría reforzar mi conocimiento en modelos de gobierno de datos y automatización del proceso, para poder llevar este tipo de proyectos un paso más allá.  
+Reconozco que debo mejorar mi gestión del tiempo, especialmente para entregas parciales que luego se integran en la entrega final.
 
 ## 🧠 Contribución Personal
 
-Siento que mi mayor aporte al equipo fue [ejemplo: organizar las vistas, integrar los diagramas, validar la coherencia entre los entregables].
+Siento que mi mayor aporte al equipo fue organizar la propuesta final, integrar la información del STRIDE, del diagnóstico y del cumplimiento, y estructurar el plan de implementación para que fuera claro, realista y presentable al cliente. También apoyé en dejar los entregables coherentes entre sí.
 
 ---
 
-_Esta reflexión individual hace parte de la entrega final del curso AREM - Arquitectura Empresarial - Universidad de La Sabana._
+Esta reflexión individual hace parte de la entrega final del curso **AREM - Arquitectura Empresarial - Universidad de La Sabana**.
